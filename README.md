@@ -1,3 +1,11 @@
+## Installation & Usage
+
+1. Copy `main.js` and `manifest.json` into `<vault>/.obsidian/plugins/ob-web-clipper/`.
+2. Restart Obsidian and enable **Page Clipper** in Settings → Community plugins.
+3. Run `Clip URL` from the command palette, paste a link, and the cleaned Markdown lands in `剪藏/` with frontmatter (title, author, date, source URL). Images are downloaded into the vault when enabled.
+
+Site rules cover Zhihu, WeChat, CSDN, Juejin, V2EX, Discourse forums, Medium and others; anything else falls back to Mozilla Readability. Nothing is fetched until you start a clip.
+
 # 网页剪藏 Web Clipper
 
 把文章、博客、知乎、公众号、论坛的正文抓下来，转成干净的 Markdown 存进库，图片可选本地化，支持批量队列。
